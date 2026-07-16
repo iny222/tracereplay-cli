@@ -1,0 +1,10 @@
+[project]
+name = 'tracereplay-cli'
+version = '0.1.0'
+description = 'Replay failed HTTP traces from JSONL logs with capped retries.'
+requires-python = '>=3.10'
+authors = [{ name = 'Janneke Smit' }]
+dependencies = []
+
+[project.scripts]
+tracereplay = 'tracereplay:main'
